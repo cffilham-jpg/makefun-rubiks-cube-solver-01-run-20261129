@@ -5,9 +5,9 @@ import { initTables, solve } from './twophase.mjs';
 
 const inputDir = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-// Practice timings: 32M nodes took 16.46s; 36M took 18.21s for ten cubes.
-// Use 40M nodes for deeper search with headroom under the 60s limit.
-const NODES_PER_CUBE = 40_000_000;
+// The initial 32M-node practice run took 16.46s for all ten cubes.
+// Keep this conservative work budget for slower single-CPU graders.
+const NODES_PER_CUBE = 32_000_000;
 
 initTables();
 for (const id of readdirSync(inputDir).sort()) {
