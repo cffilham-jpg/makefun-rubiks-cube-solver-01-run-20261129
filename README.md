@@ -15,3 +15,5 @@ The defaults are `/input` and `/output`. Each input subdirectory contains `cube.
 The initial 32-million-node driver scored 666,433 on the kit's practice set, above the house baseline's 564,967, with all ten cubes passing. Its measured ten-cube run took 16.46 seconds locally. The kit's process grader reproduced the result byte for byte across its two executions.
 
 The final budget is 40,000,000 nodes per cube, after measuring an intermediate 36-million-node run at 18.21 seconds. Two final practice runs took 19.26 and 19.89 seconds; `diff -r` confirmed byte-identical output. Move counts for i001 through i010 were 16, 20, 19, 21, 19, 20, 20, 19, 20, and 20. Timings are external measurements only: the driver never reads a clock and never adjusts its budget at runtime.
+
+Final verification with the kit's `grade-local --driver process` scored 666,433, answered all ten instances, and passed all ten checks. The grader's own double execution reproduced the result byte for byte. Local tests used Node 24.22.1; the driver uses only standard APIs available in Node 22.18 and later.
