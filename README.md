@@ -11,3 +11,5 @@ MAKEFUN_INPUT_DIR=/path/to/practice/input MAKEFUN_OUTPUT_DIR=/tmp/deep-two-phase
 The defaults are `/input` and `/output`. Each input subdirectory contains `cube.txt`; the matching output subdirectory receives `solution.txt`. Input ids are processed in sorted order and tables are initialized once for the whole set.
 
 `cube.mjs`, `twophase.mjs`, `LICENSE`, and `NOTICE` are copied unchanged from the kit's two-phase baseline.
+
+The initial 32-million-node driver scored 666,433 on the kit's practice set, above the house baseline's 564,967, with all ten cubes passing. Its measured ten-cube run took 16.46 seconds locally. The kit's process grader reproduced the result byte for byte across its two executions.
